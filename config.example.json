@@ -1,0 +1,13 @@
+{
+  "org_name": "My SOC",
+  "output_dir": "~/Desktop",
+  "palette": {
+    "primary":     [171, 0, 40],
+    "background":  [13, 13, 13],
+    "text":        [13, 13, 13],
+    "white":       [255, 255, 255]
+  },
+  "analyst_colors": {
+    "analyst.login": [60, 180, 100]
+  }
+}

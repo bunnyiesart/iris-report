@@ -1,0 +1,8 @@
+config.json
+*.pdf
+__pycache__/
+*.pyc
+.env
+/tmp/
+*_data.json
+!example_data.json

@@ -1,0 +1,75 @@
+{
+  "org_name": "Acme SOC",
+  "period_label": "14-17 Jul 2026",
+  "period_start": "2026-07-14",
+  "period_end": "2026-07-17",
+  "generated_at": "2026-07-17T10:00:00",
+  "total_closed": 312,
+  "total_open": 1,
+  "by_day": {
+    "14": 80,
+    "15": 142,
+    "16": 58,
+    "17": 32
+  },
+  "disposition": {
+    "true_positive_without_impact": 180,
+    "true_positive_with_impact": 4,
+    "false_positive": 82,
+    "legitimate": 24,
+    "unknown": 22
+  },
+  "analysts": [
+    {
+      "login": "alice.smith",
+      "display_name": "Alice Smith",
+      "initial": "A",
+      "color": [60, 180, 100],
+      "total": 160,
+      "days_label": "Seg 14/07  |  Ter 15/07  |  Qua 16/07  |  Qui 17/07",
+      "shift_label": "06h-14h",
+      "median": "18 min",
+      "mode": "10 min",
+      "mean": "22 min",
+      "sla": {"under_15": 88, "under_30": 55, "over_30": 17},
+      "by_day": {"14": 40, "15": 72, "16": 30, "17": 18}
+    },
+    {
+      "login": "bob.jones",
+      "display_name": "Bob Jones",
+      "initial": "B",
+      "color": [60, 120, 200],
+      "total": 98,
+      "days_label": "Seg 14/07  |  Ter 15/07  |  Qua 16/07  |  Qui 17/07",
+      "shift_label": "14h-22h",
+      "median": "11 min",
+      "mode": "5 min",
+      "mean": "14 min",
+      "sla": {"under_15": 62, "under_30": 25, "over_30": 11},
+      "by_day": {"14": 25, "15": 40, "16": 20, "17": 13}
+    },
+    {
+      "login": "carol.tan",
+      "display_name": "Carol Tan",
+      "initial": "C",
+      "color": [230, 150, 40],
+      "total": 54,
+      "days_label": "Seg 14/07  |  Ter 15/07  |  Qua 16/07",
+      "shift_label": "22h-06h",
+      "median": "8 min",
+      "mode": "5 min",
+      "mean": "12 min",
+      "sla": {"under_15": 38, "under_30": 12, "over_30": 4},
+      "by_day": {"14": 15, "15": 30, "16": 9}
+    }
+  ],
+  "open_cases": [
+    {
+      "case_id": 10042,
+      "name": "#10042 - [client-a] IDS Enumeration Attack - 203.0.113.45",
+      "initial_date": "2026-07-17T08:14:00-03:00",
+      "owner": "alice.smith"
+    }
+  ],
+  "output_path": "~/Desktop/SOC_Report_14-17Jul2026.pdf"
+}
